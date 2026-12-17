@@ -1,0 +1,49 @@
+body {
+  font-family: "Nunito", Verdana, sans-serif;
+  font-size: 15px;
+  color: #222;
+  margin: 0;
+  padding: 24px 32px;
+}
+
+h1 {
+  font-family: "Bree Serif", Georgia, serif;
+  font-weight: normal;
+  font-size: 28px;
+  margin: 0 0 6px;
+}
+
+.petunjuk { margin: 0 0 14px; color: #555; }
+
+label { font-weight: bold; margin-right: 6px; }
+input {
+  font: inherit;
+  width: 260px;
+  max-width: 70%;
+  padding: 6px 10px;
+  border: 1px solid #777;
+  border-radius: 3px;
+}
+
+#info { margin: 10px 0; min-height: 1.3em; font-size: 14px; color: #555; }
+
+.gulir { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { border: 1px solid #999; padding: 5px 8px; text-align: left; }
+th { background: #e4e4e4; text-align: center; }
+
+.plastik { background: #ffd84d; }
+.organik { background: #8fd18a; }
+.daun    { background: #cfae85; }
+.kertas  { background: #8dbbe8; }
+.residu  { background: #bdbdbd; }
+
+.mulai td { border-top: 2px solid #333; }
+.minggu { text-align: center; font-weight: bold; }
+.angka { text-align: right; }
+.total { font-weight: bold; }
+.catatan { background: #ffe8cc; color: #6b3a00; font-style: italic; }
+
+@media (max-width: 600px) {
+  body { padding: 16px; }
+}
